@@ -8,3 +8,4 @@ ctx-xray-report.html
 
 # docs kept locally, not pushed
 *.md
+!README.md
