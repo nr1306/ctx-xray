@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctx-xray"
+version = "0.1.0"
+description = "See where your coding agent's context window went (Codex CLI and Claude Code session logs)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Nesh Rochwani"}]
+
+[project.scripts]
+ctx-xray = "ctx_xray.__main__:main"
+
+[tool.setuptools]
+packages = ["ctx_xray"]
